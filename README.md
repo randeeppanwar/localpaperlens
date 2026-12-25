@@ -62,6 +62,7 @@ flowchart LR
 ## 📋 Requirements
 
 - Python 3.10 or newer
+- Git (available on `PATH`; on Windows, install [Git for Windows](https://git-scm.com/download/win))
 - [Ollama](https://ollama.com)
 - Several GB of free disk space for models and libraries
 - Internet for the first setup
@@ -72,7 +73,7 @@ flowchart LR
 
 ```bash
 git clone https://github.com/randeeppanwar/localpaperlens.git
-cd paper-summarizer
+cd localpaperlens
 ```
 
 Open Ollama, then run:
