@@ -1,4 +1,4 @@
-# 📚 Research Paper Summarizer
+# 📚 Local Paper Summarizer
 
 **Local RAG app for research papers and CVs, built with Ollama, ChromaDB and Streamlit.**
 
@@ -182,4 +182,4 @@ Edit these values at the top of `app.py`:
 - [ ] Process a whole folder of PDFs
 - [ ] Show the source passage under each answer
 - [ ] Better offline voices
-- [ ] Telugu and Hindi summaries
+- [ ] Sanskrit and Indic Languages summaries
